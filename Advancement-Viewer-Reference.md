@@ -55,7 +55,7 @@ In a query string the parameter repeats: `&lang=base.json&lang=overrides.json`.
 
 ### font and fontUrl
 
-`font` is a CSS font family. `fontUrl` loads a font file and uses it. Given both, the family acts as the fallback while the file loads. See [Text and fonts](Text-and-fonts).
+`font` is a CSS font family. `fontUrl` loads a font file and uses it. Given both, the family acts as the fallback while the file loads. See [Text and Fonts](Text-and-fonts).
 
 ### showHidden
 
