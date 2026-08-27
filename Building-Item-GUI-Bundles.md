@@ -2,7 +2,7 @@
 
 The item GUI renders a container screen you describe in JSON: one background texture, a set of slots, some labels, and a library of items to put in the slots. You compile that description into a bundle with `mcw-itemgui-preprocess`, and the widget loads the bundle.
 
-Slots and items are separate on purpose. The bundle defines what the screen looks like and which items exist. The embed decides which item goes in which slot, so one bundle can serve every recipe on your page. See `items` in the [Item GUI reference](Item-GUI-reference).
+Slots and items are separate on purpose. The bundle defines what the screen looks like and which items exist. The embed decides which item goes in which slot, so one bundle can serve every recipe on your page. See `items` in the [Item GUI Reference](Item-GUI-reference).
 
 ## Get the tool
 
@@ -163,7 +163,7 @@ A slot whose cell falls outside the texture produces a warning and is still emit
 
 Labels are drawn under the items, in the texture's coordinates. `shadow` adds the 1 pixel drop shadow the game uses for text over dark backgrounds. Container labels have no shadow, which is why the default is off.
 
-`text` accepts anything [Text and fonts](Text-and-fonts) describes, including `translate` components.
+`text` accepts anything [Text and Fonts](Text-and-fonts) describes, including `translate` components.
 
 ## The item library
 
