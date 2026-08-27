@@ -61,7 +61,7 @@ Then embed them, with the bundle named relative to the shell:
 
 `bundle` resolves against `embed.html`, and the textures and the font resolve against `viewer.js` beside it, so everything comes from your own host and the whole embed is same-origin with the shell. Cross-origin headers never enter into it. That is the main practical reason to self-host.
 
-See [Building advancement bundles](Building-advancement-bundles) and [Building item GUI bundles](Building-item-GUI-bundles).
+See [Building Advancement Bundles](Building-advancement-bundles) and [Building Item GUI Bundles](Building-item-GUI-bundles).
 
 ## Building the demo bundles
 
