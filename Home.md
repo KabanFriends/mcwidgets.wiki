@@ -55,7 +55,7 @@ Two topics cut across both widgets and both methods:
 | `/bundles/vanilla/bundle.json` | The vanilla advancement tree |
 | `/bundles/itemgui-demo/bundle.json` | A crafting table demo, GUI id `crafting_table` |
 
-Run your own copy instead if you need the embeds to keep working on your schedule rather than someone else's. See [Self-hosting](Self-hosting).
+Run your own copy instead if you need the embeds to keep working on your schedule rather than someone else's. See [Self-hosting](Selfhosting).
 
 ## Attribution
 
