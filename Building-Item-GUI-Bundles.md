@@ -235,7 +235,7 @@ A group carries no icon and no tooltip of its own. Those come from whichever mem
 | `--output <dir>` | Output directory. Default `./dist`. |
 | `--items <file>` | Item library path. Default `<input>/items.json`. |
 | `--gui <file>` | One GUI definition. Repeatable, and replaces the `guis/` scan entirely. |
-| `--bake-lang <file.json>` | Resolve `translate` components at build time. See [Text and fonts](Text-and-fonts). |
+| `--bake-lang <file.json>` | Resolve `translate` components at build time. See [Text and Fonts](Text-and-fonts). |
 | `--icon <id>=<file or url>` | Replace one vanilla item's icon. Repeatable. |
 | `--icon-map <file.json>` | The same overrides as a JSON object of id to file or URL. |
 | `--icon-source <ref>` | Git ref of the item render source. Default `master`. |
