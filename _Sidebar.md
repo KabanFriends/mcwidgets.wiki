@@ -2,7 +2,7 @@
 
 Embedding
 - [Embedding with iframe](Embedding-with-iframe)
-- [JavaScript API](Using-the-JavaScript-API)
+- [JavaScript API](JavaScript-API)
 
 Reference
 - [Advancement Viewer Reference](Advancement-viewer-reference)
