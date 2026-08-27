@@ -135,6 +135,3 @@ A project site is served from `/<repo>/` rather than a domain root. Nothing in t
 
 `packages/mcassets/mc-version.json` names the Minecraft version that every build-time download and every bundle's metadata is pinned to. Editing that one file moves both. It is what makes two runs of the same input produce the same output.
 
-## Attribution
-
-Minecraft textures and fonts are © Mojang Studios. Self-hosting means redistributing them, so follow Mojang's usage guidelines.
