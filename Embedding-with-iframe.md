@@ -1,6 +1,6 @@
 The fastest way to put a widget on a page. Each widget ships an iframe shell, a small HTML page whose entire body is the widget, configured through the query string. You write one `<iframe>` tag and nothing else. No build step, no JavaScript on your page, and no conflict with your own stylesheet.
 
-If you want the widget in your own DOM instead, read [Using the JavaScript API](Using-the-JavaScript-API).
+If you want the widget in your own DOM instead, read [JavaScript API](JavaScript-API).
 
 ## Embed the vanilla advancement tree
 
@@ -28,7 +28,7 @@ Write `&amp;` rather than a bare `&` between parameters. It is what HTML expects
 ></iframe>
 ```
 
-`items` fills slots by name. The slot names and item names both come from the bundle, so a bundle you build yourself decides what you can write here. See [Building item GUI bundles](Building-item-GUI-bundles).
+`items` fills slots by name. The slot names and item names both come from the bundle, so a bundle you build yourself decides what you can write here. See [Building Item GUI Bundles](Building-item-GUI-bundles).
 
 ## Point at your own bundle
 
@@ -86,7 +86,7 @@ Inside a long article you may prefer the tree to refuse vertical swipes outright
 
 ## Every parameter
 
-- [Advancement viewer reference](Advancement-viewer-reference)
-- [Item GUI reference](Item-GUI-reference)
+- [Advancement Viewer Reference](Advancement-viewer-reference)
+- [Item GUI Reference](Item-GUI-reference)
 
 Translation files, text components, and the font options are described in [Text and fonts](Text-and-fonts).
