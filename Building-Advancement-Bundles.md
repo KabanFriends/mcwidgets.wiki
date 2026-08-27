@@ -54,7 +54,7 @@ public/advancements/
 
 `bundle.json` references the icons by relative path, and the widget resolves them against the bundle's own URL. Move or rename the directory freely. Split it up and the icons stop loading.
 
-Serve the whole directory. If the page that runs the widget is on another origin, `bundle.json` needs `Access-Control-Allow-Origin`, and the icons beside it do not. See [Embedding with an iframe](Embedding-with-an-iframe) for which origin actually matters.
+Serve the whole directory. If the page that runs the widget is on another origin, `bundle.json` needs `Access-Control-Allow-Origin`, and the icons beside it do not. See [Embedding with iframe](Embedding-with-iframe) for which origin actually matters.
 
 ## Options
 
@@ -63,7 +63,7 @@ Serve the whole directory. If the page that runs the widget is on another origin
 | `--input <dir>` | Datapack root or folder of advancement JSON. Required. |
 | `--output <dir>` | Output directory. Default `./dist`. |
 | `--exclude <name>` | Skip JSON under any folder with this name. Repeatable. |
-| `--bake-lang <file.json>` | Resolve `translate` components at build time. See [Text and fonts](Text-and-fonts). |
+| `--bake-lang <file.json>` | Resolve `translate` components at build time. See [Text and Fonts](Text-and-fonts). |
 | `--tab-order <list>` | Comma-separated tab ids or path prefixes, in display order. |
 | `--icon <id>=<file or url>` | Replace one item's icon. Repeatable. |
 | `--icon-map <file.json>` | The same overrides as a JSON object of id to file or URL. |
@@ -165,4 +165,4 @@ At the minimum window size the capacities match the game exactly: 8 above, 8 bel
 ></iframe>
 ```
 
-Or mount it yourself. See [Using the JavaScript API](Using-the-JavaScript-API).
+Or mount it yourself. See [JavaScript API](JavaScript-API).
