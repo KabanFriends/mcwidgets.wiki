@@ -16,7 +16,7 @@ curl -I https://example.com/advancements/bundle.json
 
 Your browser's network panel will also show the request as blocked, with the reason.
 
-Serving the bundle from the same origin as the widget removes the problem entirely. See [Self-hosting](Self-hosting).
+Serving the bundle from the same origin as the widget removes the problem entirely. See [Self-hosting](Selfhosting).
 
 ### HTTP 404 Not Found for ...
 
@@ -112,7 +112,7 @@ An element with no content has no height, and a widget in a zero-height box draw
 
 ### The error panel is somewhere unexpected
 
-The error panel positions itself absolutely and fills its container. Without `position: relative` on the container it escapes to the nearest positioned ancestor, which can put it far from where you are looking. See [Using the JavaScript API](Using-the-JavaScript-API).
+The error panel positions itself absolutely and fills its container. Without `position: relative` on the container it escapes to the nearest positioned ancestor, which can put it far from where you are looking. See [JavaScript API](JavaScript-API).
 
 ### The module did not load
 
@@ -146,4 +146,4 @@ An advancement names a parent that is not in `--input`, or the parent links form
 
 ### An icon download failed
 
-The build continues and the icon becomes a missing-texture square. Custom items your datapack invents have no vanilla render, so give them one with `--icon` or `--icon-map`. See [Building advancement bundles](Building-advancement-bundles).
+The build continues and the icon becomes a missing-texture square. Custom items your datapack invents have no vanilla render, so give them one with `--icon` or `--icon-map`. See [Building Advancement Bundles](Building-advancement-bundles).
