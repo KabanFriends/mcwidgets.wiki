@@ -25,7 +25,7 @@ If you only want the vanilla advancement tree, the embed host already publishes 
 
 | Method | What you write | Good for |
 | --- | --- | --- |
-| [Embedding with iframe](Embedding-with-an-iframe) | One `<iframe>` tag | Blog posts, wikis, any CMS that allows iframes |
+| [Embedding with iframe](Embedding-with-iframe) | One `<iframe>` tag | Blog posts, wikis, any CMS that allows iframes |
 | [JavaScript API](Using-the-JavaScript-API) | An `import` and one function call | Pages where the widget shares the DOM with your own interface |
 | [Self-hosting](Self-hosting) | A copy of the static site | Control over versions, uptime, and what your readers connect to |
 
