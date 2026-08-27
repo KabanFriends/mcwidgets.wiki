@@ -1,4 +1,4 @@
-Mount a widget into an element on your own page. Use this when the widget has to sit in your DOM: when your page controls it, when you need several instances, or when an iframe is in the way. If you just want a picture on a page, [Embedding with an iframe](Embedding-with-an-iframe) is less work.
+Mount a widget into an element on your own page. Use this when the widget has to sit in your DOM: when your page controls it, when you need several instances, or when an iframe is in the way. If you just want a picture on a page, [Embedding with iframe](Embedding-with-iframe) is less work.
 
 Each widget is one self-contained ES module. It has no runtime dependencies, ships no CSS file, and injects the few styles it needs into `document.head` when it mounts.
 
@@ -123,5 +123,5 @@ await mountAdvancements(el, {
 
 ## Every option
 
-- [Advancement viewer reference](Advancement-viewer-reference)
-- [Item GUI reference](Item-GUI-reference)
+- [Advancement Viewer Reference](Advancement-viewer-reference)
+- [Item GUI Reference](Item-GUI-reference)
