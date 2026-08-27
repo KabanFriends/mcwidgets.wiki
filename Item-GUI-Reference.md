@@ -1,6 +1,6 @@
 Every setting the item GUI accepts. The iframe shell and the JavaScript API expose the same settings under different names, listed side by side below.
 
-For task-shaped guidance, see [Embedding with an iframe](Embedding-with-an-iframe) and [Using the JavaScript API](Using-the-JavaScript-API).
+For task-shaped guidance, see [Embedding with iframe](Embedding-with-iframe) and [JavaScript API](JavaScript-API).
 
 ## Settings
 
@@ -21,7 +21,7 @@ For task-shaped guidance, see [Embedding with an iframe](Embedding-with-an-ifram
 
 ### bundleUrl
 
-The `bundle.json` produced by the preprocessor. See [Building item GUI bundles](Building-item-GUI-bundles).
+The `bundle.json` produced by the preprocessor. See [Building Item GUI Bundles](Building-item-GUI-bundles).
 
 Relative values resolve against the page that runs the widget, which for an iframe embed is `embed.html` on the embed host, not your page.
 
@@ -87,7 +87,7 @@ What is painted behind the GUI texture.
 
 ### langUrls and lang
 
-JSON files of translation keys, applied in order, with later files overriding earlier ones. Label texts and item tooltips that use `translate` components read from them. See [Text and fonts](Text-and-fonts).
+JSON files of translation keys, applied in order, with later files overriding earlier ones. Label texts and item tooltips that use `translate` components read from them. See [Text and Fonts](Text-and-fonts).
 
 In a query string the parameter repeats: `&lang=base.json&lang=overrides.json`.
 
@@ -114,4 +114,4 @@ Tooltips may overflow the GUI and reach the edge of the container, exactly as th
 
 The GUI texture's own size is the minimum. A vanilla crafting table page is 176 by 166 GUI pixels, so at scale 1 that is 176 by 166 CSS pixels. The GUI is centred in whatever container it gets and is never stretched.
 
-The container needs an explicit width and height. See [Using the JavaScript API](Using-the-JavaScript-API) for the container rules.
+The container needs an explicit width and height. See [JavaScript API](JavaScript-API) for the container rules.
