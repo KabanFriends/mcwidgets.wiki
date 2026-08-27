@@ -16,8 +16,8 @@ Neither widget reads datapack JSON or game assets at runtime. You compile your c
 
 So a working embed needs two things reachable over HTTP: the widget, and your bundle.
 
-- [Building advancement bundles](Building-advancement-bundles)
-- [Building item GUI bundles](Building-item-GUI-bundles)
+- [Building Advancement Bundles](Building-advancement-bundles)
+- [Building Item GUI Bundles](Building-item-GUI-bundles)
 
 If you only want the vanilla advancement tree, the embed host already publishes a bundle for it and you can skip the preprocessor entirely.
 
@@ -25,18 +25,18 @@ If you only want the vanilla advancement tree, the embed host already publishes 
 
 | Method | What you write | Good for |
 | --- | --- | --- |
-| [Embedding with an iframe](Embedding-with-an-iframe) | One `<iframe>` tag | Blog posts, wikis, any CMS that allows iframes |
-| [Using the JavaScript API](Using-the-JavaScript-API) | An `import` and one function call | Pages where the widget shares the DOM with your own interface |
+| [Embedding with iframe](Embedding-with-an-iframe) | One `<iframe>` tag | Blog posts, wikis, any CMS that allows iframes |
+| [JavaScript API](Using-the-JavaScript-API) | An `import` and one function call | Pages where the widget shares the DOM with your own interface |
 | [Self-hosting](Self-hosting) | A copy of the static site | Control over versions, uptime, and what your readers connect to |
 
 Both embedding methods accept the same settings under different names. Each setting is listed once, per widget:
 
-- [Advancement viewer reference](Advancement-viewer-reference)
-- [Item GUI reference](Item-GUI-reference)
+- [Advancement Viewer Reference](Advancement-viewer-reference)
+- [Item GUI Reference](Item-GUI-reference)
 
 Two topics cut across both widgets and both methods:
 
-- [Text and fonts](Text-and-fonts), for text components, translation files, and swapping the pixel font.
+- [Text and Fonts](Text-and-fonts), for text components, translation files, and swapping the pixel font.
 - [Troubleshooting](Troubleshooting), for the errors the widgets print into the page.
 
 ## The embed host
