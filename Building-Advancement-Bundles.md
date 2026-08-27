@@ -147,7 +147,7 @@ An advancement with no `display` is invisible, and its children attach to the ne
 
 A root advancement with no `display` produces no tab. Its children still attach. The run prints a warning naming the root.
 
-An advancement with `"hidden": true` is left out of the rendered tree until it is marked complete, matching the game, where the server never sends an unearned hidden advancement. Turn on `showHidden` to draw them anyway, which is usually what a guide wants. See [Advancement viewer reference](Advancement-viewer-reference).
+An advancement with `"hidden": true` is left out of the rendered tree until it is marked complete, matching the game, where the server never sends an unearned hidden advancement. Turn on `showHidden` to draw them anyway, which is usually what a guide wants. See [Advancement Viewer Reference](Advancement-viewer-reference).
 
 ## How many tabs fit
 
