@@ -14,6 +14,6 @@ Building bundles
 - [Building Item GUI Bundles](Building-item-GUI-bundles)
 
 Running it yourself
-- [Self-hosting](Self\-hosting)
+- [Self-hosting](Self--hosting)
 
 - [Troubleshooting](Troubleshooting)
