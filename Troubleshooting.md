@@ -84,7 +84,7 @@ A font on another origin also needs cross-origin headers.
 
 ### Raw keys instead of text, like advancements.story.root.title
 
-No translation is available for those keys. Either bake the strings into the bundle with `--bake-lang`, or serve a language file and point `lang` at it. [Text and fonts](Text-and-fonts) covers both, and when each one is the right choice.
+No translation is available for those keys. Either bake the strings into the bundle with `--bake-lang`, or serve a language file and point `lang` at it. [Text and Fonts](Text-and-fonts) covers both, and when each one is the right choice.
 
 ### Half the advancements are missing
 
